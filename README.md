@@ -9,5 +9,5 @@ Systems & network administration student.
 - [vpn-gate-gui](https://github.com/knyq/vpn-gate-gui) — one-click Windows GUI for VPN Gate servers over OpenVPN
 - [iblislookup](https://github.com/knyq/iblislookup) — Discord toolbox (Laravel), deployed with Docker, Helm and GitHub Actions
 - [discord-antiraid-bot](https://github.com/knyq/discord-antiraid-bot) — Discord anti-raid / anti-nuke bot
-- [username-finder](https://github.com/knyq/username-finder) — Electron app with a custom HTTP / SOCKS proxy engine
+- [Unclaimed](https://github.com/knyq/unclaimed-app) — Windows app that finds unclaimed usernames on Discord, Roblox, GitHub, TikTok and Instagram
 - [vencord-plugins](https://github.com/knyq/vencord-plugins) — Vencord / Equicord plugins
